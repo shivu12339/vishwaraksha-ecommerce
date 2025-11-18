@@ -1,0 +1,9 @@
+package com.example.vishwaraksha.model;
+
+public enum OrderStatus {
+    PENDING,
+    CONFIRMED,
+    SHIPPED,
+    DELIVERED,
+    CANCELLED
+}
